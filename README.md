@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Kling AI is Kuaishou's generative video AI platform. The Kling AI Open Platform (developer API) turns text and images into video and imagery through an asynchronous create-a-task then query-the-task workflow, covering text-to-video, image-to-video, multi-image-to-video, video extension, lip-sync, video effects, image generation (Kolors), and Kolors virtual try-on. The API authenticates with a JWT signed from an Access Key / Secret Key pair and is billed against prepaid resource packs.
+Kling AI, part of Kuaishou, provides a cloud‑based generative video and image platform. Its developer API lets developers submit text, images or multi‑image inputs to create AI‑generated videos, image‑to‑video, video extensions, lip‑sync, visual effects, and Kolors image generation including virtual try‑on. The service operates via an asynchronous task model (create then poll) and uses JWT authentication with access‑key credentials, billed through prepaid resource packs. The platform targets professional creators, marketers and enterprises seeking scalable AI‑driven media production.
 
 **Areas:** Video Generation · AI Video · Generative AI · Image-to-Video · Artificial Intelligence · Generative Video · Lip Sync · Virtual Try-On · Image Generation
 
@@ -97,7 +97,30 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Kling Ai Agentic Access](https://apis.io/agentic-access/kling-ai/kling-ai-agentic-access/)
+- [Kling AI Agentic Access](https://apis.io/agentic-access/kling-ai/kling-ai-agentic-access/)
+
+#### JSON Schema (12)
+
+The data models the API reads and writes.
+
+- [AccountCostsResponse](https://apis.io/schemas/kling-ai/kling-ai-account-costs-response/)
+- [ImageGenerationRequest](https://apis.io/schemas/kling-ai/kling-ai-image-generation-request/)
+- [ImageTaskResponse](https://apis.io/schemas/kling-ai/kling-ai-image-task-response/)
+- [ImageToVideoRequest](https://apis.io/schemas/kling-ai/kling-ai-image-to-video-request/)
+- [LipSyncRequest](https://apis.io/schemas/kling-ai/kling-ai-lip-sync-request/)
+- [MultiImageToVideoRequest](https://apis.io/schemas/kling-ai/kling-ai-multi-image-to-video-request/)
+- [TaskCreatedResponse](https://apis.io/schemas/kling-ai/kling-ai-task-created-response/)
+- [TextToVideoRequest](https://apis.io/schemas/kling-ai/kling-ai-text-to-video-request/)
+- [VideoEffectsRequest](https://apis.io/schemas/kling-ai/kling-ai-video-effects-request/)
+- [VideoExtendRequest](https://apis.io/schemas/kling-ai/kling-ai-video-extend-request/)
+- [VideoTaskResponse](https://apis.io/schemas/kling-ai/kling-ai-video-task-response/)
+- [VirtualTryOnRequest](https://apis.io/schemas/kling-ai/kling-ai-virtual-try-on-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Kling Ai Context](https://apis.io/jsonld/kling-ai/kling-ai-context/)
 
 #### Collections (9)
 
@@ -113,29 +136,36 @@ Postman and Open Collection request collections.
 - [Kling AI Open Platform Account Video Extension API](https://apis.io/collections/kling-ai/open-kling-ai-video-extension-api/)
 - [Kling AI Open Platform Account Virtual Try-On API](https://apis.io/collections/kling-ai/open-kling-ai-virtual-try-on-api/)
 
-#### Security (1)
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Kling AI API Rules](https://apis.io/rules/kling-ai/kling-ai-rules/)
+
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Kling Ai Authentication](https://apis.io/security/kling-ai/kling-ai-authentication/)
+- [Kling AI Authentication](https://apis.io/security/kling-ai/kling-ai-authentication/)
+- [Kling AI Domain Security](https://apis.io/security/kling-ai/kling-ai-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Kling Ai Plans Pricing](https://apis.io/plans/kling-ai/kling-ai-plans-pricing/)
+- [Kling AI Plans Pricing](https://apis.io/plans/kling-ai/kling-ai-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Kling Ai Rate Limits](https://apis.io/rate-limits/kling-ai/kling-ai-rate-limits/)
+- [Kling AI Rate Limits](https://apis.io/rate-limits/kling-ai/kling-ai-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Kling Ai Finops](https://apis.io/finops/kling-ai/kling-ai-finops/)
+- [Kling AI Finops](https://apis.io/finops/kling-ai/kling-ai-finops/)
 
 ## Where to find this API
 
@@ -143,7 +173,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://klingai.com)
 - [Documentation](https://app.klingai.com/global/dev/document-api/quickStart/productIntroduction/overview)
+- [Getting started](https://kling.ai/quickstart/klingai-video-3-model-user-guide)
 - [Pricing](https://kling.ai/dev/pricing)
+- [Changelog](https://kling.ai/release-note/release-notes/z8zeqsxwol?type=dialog)
+- [Blog](https://kling.ai/blog)
+- [Privacy policy](https://kling.ai/docs/privacy-policy)
 
 ## API Evangelist rating
 
