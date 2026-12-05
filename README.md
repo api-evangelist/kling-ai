@@ -72,7 +72,7 @@ Kling AI, part of Kuaishou, provides a cloud‑based generative video and image 
 
 Everything profiled for Kling AI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/kling-ai/](https://apis.io/providers/kling-ai/)** — or go straight to one of the APIs or properties below.
 
-### APIs (8)
+### APIs (12)
 
 - [Kling AI Account API](https://apis.io/apis/kling-ai/kling-ai-account-api/) — Resource-pack balance and consumption.
 - [Kling AI Image Generation API](https://apis.io/apis/kling-ai/kling-ai-image-generation-api/) — Generate still images with the Kolors models.
@@ -82,6 +82,10 @@ Everything profiled for Kling AI is published on APIs.io rather than in this rep
 - [Kling AI Video Effects API](https://apis.io/apis/kling-ai/kling-ai-video-effects-api/) — Apply preset creative effects to images.
 - [Kling AI Video Extension API](https://apis.io/apis/kling-ai/kling-ai-video-extension-api/) — Extend an existing generated video.
 - [Kling AI Virtual Try-On API](https://apis.io/apis/kling-ai/kling-ai-virtual-try-on-api/) — Composite a garment onto a person image.
+- [Kling AI MCP Server (Global)](https://apis.io/apis/kling-ai/kling-ai-mcp-global/) — Official hosted MCP endpoint for the Global region (kling.ai), OAuth sign-in with a Global Kling account only; no API key or header.
+- [Kling AI MCP Plugin Endpoint (Global)](https://apis.io/apis/kling-ai/kling-ai-mcp-plugin-global/) — Global MCP plugin endpoint configured by the official Claude plugin; OAuth only, using a Global Kling account; separate from China accounts.
+- [Kling AI MCP Server (China)](https://apis.io/apis/kling-ai/kling-ai-mcp-china/) — Official hosted MCP endpoint for the China region (klingai.com), OAuth sign-in with a China-region Kling account only; no API key or header.
+- [Kling AI MCP Plugin Endpoint (China)](https://apis.io/apis/kling-ai/kling-ai-mcp-plugin-china/) — China MCP plugin endpoint configured by the official China Claude plugin; OAuth only, using a China-region Kling account; separate from Global accounts.
 
 ### Published properties
 
@@ -171,7 +175,7 @@ What the API costs to run, by operation.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://klingai.com)
+- [Website](https://kling.ai)
 - [Documentation](https://app.klingai.com/global/dev/document-api/quickStart/productIntroduction/overview)
 - [Getting started](https://kling.ai/quickstart/klingai-video-3-model-user-guide)
 - [Pricing](https://kling.ai/dev/pricing)
